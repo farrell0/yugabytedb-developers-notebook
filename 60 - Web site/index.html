@@ -245,6 +245,39 @@
                 >
                     <h2>Monthly articles 2026</h2>
                     <div class="article-card">
+                        <p class="article-date">December 2026</p>
+                        <p>
+                            <strong>Question:</strong> My universe spans
+                            regions, and every commit waits for a replica in
+                            another region. I'd accept losing the last second
+                            or two of writes in a real region failure, if
+                            commits ran at in-region speed and I had a
+                            readable copy elsewhere that I could make live
+                            with one statement. Do I need a second universe
+                            and xCluster for that?
+                        </p>
+                        <p>
+                            <strong>Farrell:</strong> This month we built and
+                            tested a working prototype that brings
+                            Cassandra-style "datacenters" to yugabyteDB YSQL,
+                            inside one universe: commits stay in one region,
+                            an asynchronous read-only copy lives in another,
+                            and promote, re-protect (by database clone) and
+                            switchover are one statement each. Tested on a
+                            7-node, 3-region YBA universe, with a
+                            <a href="https://www.youtube.com/watch?v=fyBSIvGi5Q4" target="_blank" rel="noreferrer">demo video</a>.
+                        </p>
+                        <p><em>Demo app: <a href="https://github.com/farrell0/yugabytedb-ec-pub" target="_blank" rel="noreferrer">farrell0/yugabytedb-ec-pub</a> (demo application only)</em></p>
+                        <p>
+                            <a
+                                href="62%20-%20Monthly%20articles/2026-12%20-%20Datacenters%20for%20YugabyteDB%20YSQL/12%20-%20Datacenters%20for%20YugabyteDB%20YSQL.pdf"
+                                target="_blank"
+                                rel="noreferrer"
+                                >Read article (PDF)</a
+                            >
+                        </p>
+                    </div>
+                    <div class="article-card">
                         <p class="article-date">November 2026</p>
                         <p>
                             <strong>Question:</strong> I've been manually
