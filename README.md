@@ -21,7 +21,9 @@ This is a personal blog where we answer one or more questions each month from yu
 >My universe spans regions, and every commit waits for a replica in another region. I'd accept losing the last second or two of writes in a real region failure, if commits ran at in-region speed and I had a readable copy elsewhere that I could make live with one statement. Do I need a second universe and xCluster for that?
 >
 >Farrell:
->This month we built and tested a working prototype that brings Cassandra-style "datacenters" to yugabyteDB YSQL, inside one universe: commits stay in one region, an asynchronous read-only copy lives in another, and promote, re-protect (by database clone) and switchover are one statement each. Tested on a 7-node, 3-region YBA universe. [Demo video](https://www.youtube.com/watch?v=fyBSIvGi5Q4) and [demo app](https://github.com/farrell0/yugabytedb-ec-pub) (demo application only).
+>This month we built and tested a working prototype that brings Cassandra-style "datacenters" to yugabyteDB YSQL, inside one universe: commits stay in one region, an asynchronous read-only copy lives in another, and promote, re-protect (by database clone) and switchover are one statement each. Tested on a 7-node, 3-region YBA universe. [Demo app](https://github.com/farrell0/yugabytedb-ec-pub) (demo application only).
+>
+>**▶ Watch the demo video:** https://www.youtube.com/watch?v=fyBSIvGi5Q4
 >
 >[Read article](./62%20-%20Monthly%20articles/2026-12%20-%20Datacenters%20for%20YugabyteDB%20YSQL/)
 
