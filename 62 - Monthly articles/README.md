@@ -23,6 +23,8 @@ This is a personal blog where we answer one or more questions each month from yu
 >Farrell:
 >A guided tour of AMP, Yugabyte's Agentic Postgres Platform: its goals (serverless PostgreSQL, zero-copy branching, many engines, built for AI agents), its object model, and, on a local pre-release lab install, a DocumentDB cluster used end to end from mongosh and psql, and branched.
 >
->**AMP is in controlled release as a SaaS in yugabyteDB Aeon. Start with Jim Knicely's article:** https://yugabytedb.tips/get-started-with-amp-mcp-connect-claude-code-to-serverless-postgres/
+>**AMP is in controlled release as a SaaS in yugabyteDB Aeon.**
+>
+>**Start with Jim Knicely's article:** https://yugabytedb.tips/get-started-with-amp-mcp-connect-claude-code-to-serverless-postgres/
 >
 >[Read article](./2027-01%20-%20A%20First%20Look%20at%20AMP/)
